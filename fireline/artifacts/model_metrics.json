@@ -1,0 +1,28 @@
+{
+  "RandomForest": {
+    "roc_auc": 0.8122,
+    "pr_auc": 0.1752,
+    "brier": 0.0614,
+    "cv_auc_5fold": 0.8058
+  },
+  "XGBoost": {
+    "roc_auc": 0.7808,
+    "pr_auc": 0.1601,
+    "brier": 0.0911,
+    "cv_auc_5fold": 0.7931
+  },
+  "selected_model": "RandomForest",
+  "feature_importance": {
+    "elevation_m": 0.0774,
+    "slope_deg": 0.0696,
+    "veg_code": 0.0261,
+    "veg_density": 0.0856,
+    "fuel_moisture": 0.1579,
+    "road_dist_m": 0.0818,
+    "temp_c": 0.17,
+    "humidity_pct": 0.2102,
+    "wind_speed_kmh": 0.1214
+  },
+  "train_rows": 11250,
+  "test_rows": 3750
+}

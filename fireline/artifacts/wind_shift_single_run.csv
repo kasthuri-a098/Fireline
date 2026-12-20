@@ -1,0 +1,5 @@
+strategy,burned_before_disruption_ha,additional_burned_ha,containment_after_disruption_min,drops_after_disruption,travel_after_disruption_km,max_simultaneous_fronts,unit_utilisation_pct,replan_events,replan_time_ms,state_integrity_ok,no_teleport_ok
+none,524,1108,720,0,0.0,8,0.0,0,,True,True
+baseline,319,1139,720,65,42.3,8,100.0,0,,True,True
+original,173,11,110,12,7.2,1,100.0,0,,True,True
+adaptive,173,4,80,10,5.2,1,100.0,1,42.5,True,True

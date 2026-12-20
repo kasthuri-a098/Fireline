@@ -1,0 +1,4 @@
+strategy,seed,contained,burned_area_ha,containment_time_min,water_drops,travel_km,peak_burning_cells
+none,0,True,777,1430,0,0.0,114
+baseline,0,False,602,1440,60,112.4,74
+optimized,0,True,192,510,10,42.0,53

@@ -1,0 +1,11 @@
+numpy
+pandas
+scipy
+scikit-learn
+joblib
+pillow
+requests
+streamlit>=1.50
+plotly
+# optional: a second model type (used automatically if installed)
+xgboost

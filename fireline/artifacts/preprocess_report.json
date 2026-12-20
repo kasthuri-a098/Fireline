@@ -1,0 +1,29 @@
+{
+  "data_source": "synthetic",
+  "cells_rows_raw": 4177,
+  "cells_duplicates_removed": 81,
+  "moisture_percent_fixed": 157,
+  "cells_missing_before": {
+    "elevation_m": 61,
+    "veg_code": 40,
+    "veg_density": 122,
+    "fuel_moisture": 122
+  },
+  "weather_rows_raw": 76,
+  "weather_duplicates_removed": 4,
+  "wind_unit_converted": 4,
+  "weather_impossible_values": 2,
+  "weather_missing_before": {
+    "temp_c": 3,
+    "humidity_pct": 5,
+    "wind_speed_kmh": 3,
+    "wind_dir_deg": 3
+  },
+  "history_missing_before": {
+    "veg_density": 450,
+    "fuel_moisture": 450,
+    "temp_c": 450,
+    "humidity_pct": 450,
+    "wind_speed_kmh": 450
+  }
+}
